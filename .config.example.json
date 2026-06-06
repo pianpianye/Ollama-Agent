@@ -1,0 +1,59 @@
+{
+  "ollama": {
+    "base_url": "http://localhost:11434",
+    "timeout": 30,
+    "stream": false
+  },
+  "model": {
+    "name": "qwen2.5:1.5b",
+    "temperature": 0.7,
+    "top_p": 0.9,
+    "top_k": 40,
+    "num_predict": 512,
+    "repeat_penalty": 1.1
+  },
+  "agent": {
+    "name": "LocalAgent",
+    "version": "1.0.0",
+    "max_file_size_mb": 10,
+    "max_output_lines": 1000,
+    "command_timeout": 30,
+    "enable_logging": false,
+    "log_level": "INFO",
+    "auto_check_model": true
+  },
+  "security": {
+    "dangerous_commands": ["del", "rm", "format", "rd", "remove"],
+    "allowed_extensions": ["txt", "py", "json", "md", "csv", "xml", "yaml", "yml"],
+    "blocked_paths": ["C:\\Windows", "C:\\Program Files"],
+    "require_confirmation": true,
+    "max_command_length": 500,
+    "allow_file_deletion": false,
+    "allow_file_modification": false,
+    "allow_file_creation": false,
+    "allow_folder_deletion": false,
+    "allow_folder_creation": false
+  },
+  "ui": {
+    "enable_colors": true,
+    "show_thinking_animation": true,
+    "show_timings": true,
+    "banner_enabled": true,
+    "prompt_symbol": "$",
+    "date_format": "%Y-%m-%d %H:%M:%S"
+  },
+  "file_operations": {
+    "default_encoding": "utf-8",
+    "create_backup": true,
+    "backup_folder": ".Backup",
+    "backup_suffix": "",
+    "show_file_preview": true,
+    "preview_lines": 20,
+    "show_delete_preview": true,
+    "hide_backup_folder": true
+  },
+  "paths": {
+    "working_directory": ".",
+    "config_directory": "."
+  }
+}

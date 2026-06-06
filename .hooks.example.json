@@ -1,0 +1,13 @@
+{
+  "enabled": true,
+  "description": "Example auto tasks for code audit",
+  "auto_tasks": [
+    "List all Python files in current directory",
+    "Show current working directory path",
+    "Show today's date and time"
+  ],
+  "custom_instructions": "You are a helpful assistant. Use list_directory to list files, execute_command for system commands. Keep responses concise.",
+  "on_startup": true,
+  "on_exit": false,
+  "tasks_before_prompt": true
+}
